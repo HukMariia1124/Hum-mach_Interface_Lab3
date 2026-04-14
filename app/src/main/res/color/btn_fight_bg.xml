@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- DISABLED (locked) — desaturated brown-grey, matches Bag locked palette -->
+    <item android:state_enabled="false"
+        android:color="#3d231c"/>
+
+    <!-- PRESSED — vivid flash -->
+    <item android:state_pressed="true"
+        android:color="#4f1609"/>
+
+    <!-- DEFAULT -->
+    <item android:color="#661A0A"/>
+
+</selector>

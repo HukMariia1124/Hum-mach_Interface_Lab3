@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="BattleButtonShape" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">cut</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <style name="BattleButton" parent="Widget.MaterialComponents.Button">
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="iconGravity">textStart</item>
+        <item name="shapeAppearance">@style/BattleButtonShape</item>
+        <item name="fontFamily">@font/pokemon_pixel_font</item>
+        <item name="android:textSize">14sp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:stateListAnimator">@animator/button_press</item>
+    </style>
+
+    <style name="BattleButton.Fight" parent="BattleButton">
+        <item name="backgroundTint">@color/btn_fight_bg</item>
+        <item name="strokeColor">@color/btn_fight_stroke</item>
+        <item name="android:textColor">@color/btn_fight_stroke</item>
+        <item name="iconTint">@color/btn_fight_stroke</item>
+    </style>
+    <!-- BAG — replace flat colors with btn_bag_bg / btn_bag_stroke / btn_bag_text analogues -->
+    <style name="BattleButton.Bag" parent="BattleButton">
+        <item name="backgroundTint">@color/btn_bag_bg</item>
+        <item name="strokeColor">@color/btn_bag_stroke</item>
+        <item name="android:textColor">@color/btn_bag_stroke</item>
+        <item name="iconTint">@color/btn_bag_stroke</item>
+    </style>
+
+    <!-- CHIMERA — replace with btn_chimera_* -->
+    <style name="BattleButton.Chimera" parent="BattleButton">
+        <item name="backgroundTint">@color/btn_chimera_bg</item>
+        <item name="strokeColor">@color/btn_chimera_stroke</item>
+        <item name="android:textColor">@color/btn_chimera_stroke</item>
+        <item name="iconTint">@color/btn_chimera_stroke</item>
+    </style>
+
+    <!-- RUN — replace with btn_run_* -->
+    <style name="BattleButton.Run" parent="BattleButton">
+        <item name="backgroundTint">@color/btn_run_bg</item>
+        <item name="strokeColor">@color/btn_run_stroke</item>
+        <item name="android:textColor">@color/btn_run_stroke</item>
+        <item name="iconTint">@color/btn_run_stroke</item>
+    </style>
+</resources>

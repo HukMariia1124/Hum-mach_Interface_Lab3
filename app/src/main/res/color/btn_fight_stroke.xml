@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- DISABLED — barely visible border -->
+    <item android:state_enabled="false"
+        android:color="#4DFF6B35"/>
+
+    <!-- PRESSED — glowing border -->
+    <item android:state_pressed="true"
+        android:color="#FFFF9060"/>
+
+    <!-- DEFAULT -->
+    <item android:color="#FFFF6B35"/>
+
+</selector>
